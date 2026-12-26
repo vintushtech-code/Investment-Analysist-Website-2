@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Insights & Investor Academy — Sankalp Fiduciary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="site-top-strip"></div>
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <!-- Filterable Research Briefs -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Fiduciary Research Library</div>
+          <h1 class="display-title">Evidence-led notes for <em>patient</em> capital.</h1>
+          <p class="lead">
+            Long-form research briefs on fee drag, post-tax fixed income, sequence-of-returns risk, and cross-border NRI structuring. Click any brief to read the full memo.
+          </p>
+        </div>
+
+        <div class="filter-bar" id="briefs-filter"></div>
+        <div class="grid-3" id="briefs-grid"></div>
+      </div>
+    </section>
+
+    <!-- Structured Investor Curriculum (Kalphora-inspired educational clarity) -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Sankalp Investor Curriculum</div>
+          <h2 class="section-title">Four foundational modules every client masters.</h2>
+          <p class="lead">Informed clients make resilient investors. Every onboarding includes structured walkthroughs of these four core wealth-management pillars.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <div class="mono" style="color:var(--brand-accent); font-size:0.78rem; margin-bottom:0.45rem;">MODULE 01</div>
+            <h3 style="margin:0 0 0.5rem;">Reading a Mutual Fund Factsheet & Rolling Returns</h3>
+            <p style="color:var(--text-secondary); margin:0;">
+              Why point-to-point 1-year returns mislead, how to evaluate 5-year rolling consistency, and how to spot style drift or excessive cash calls.
+            </p>
+          </article>
+          <article class="card">
+            <div class="mono" style="color:var(--brand-accent); font-size:0.78rem; margin-bottom:0.45rem;">MODULE 02</div>
+            <h3 style="margin:0 0 0.5rem;">Post-Tax Fixed Income & Sovereign Yield Ladders</h3>
+            <p style="color:var(--text-secondary); margin:0;">
+              Comparing Arbitrage funds, T-Bills, RBI Floating Rate Bonds, and Target Maturity G-Secs on an after-tax, after-inflation basis.
+            </p>
+          </article>
+          <article class="card">
+            <div class="mono" style="color:var(--brand-accent); font-size:0.78rem; margin-bottom:0.45rem;">MODULE 03</div>
+            <h3 style="margin:0 0 0.5rem;">Pure Risk Transfer: Term Life & Super Top-Up Health</h3>
+            <p style="color:var(--text-secondary); margin:0;">
+              Calculating human-life value, avoiding endowment traps, and structuring base + super top-up health cover for multi-generation households.
+            </p>
+          </article>
+          <article class="card">
+            <div class="mono" style="color:var(--brand-accent); font-size:0.78rem; margin-bottom:0.45rem;">MODULE 04</div>
+            <h3 style="margin:0 0 0.5rem;">Nomination, Joint Holding & Estate Continuity</h3>
+            <p style="color:var(--text-secondary); margin:0;">
+              Ensuring every demat, MF folio, EPF, and bank account uses Either-or-Survivor / harmonized nominees and a clear consolidated asset register.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Emergency Runway & Equity Band Quick-Check -->
+    <section class="section">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Self-Diagnostic Tool</div>
+          <h2 class="section-title">Emergency Runway & Goal Horizon Quick-Check</h2>
+          <p class="lead">
+            Before committing capital to equity markets, verify your 9-month liquidity floor and the appropriate equity band for your primary goal horizon.
+          </p>
+        </div>
+        <div class="sim-box">
+          <div class="slider-row">
+            <div class="slider-head">
+              <label for="qc-expense">Monthly Essential Household Burn</label>
+              <strong id="qc-exp-val">₹1.00 L/mo</strong>
+            </div>
+            <input type="range" id="qc-expense" min="30000" max="500000" step="10000" value="100000" />
+          </div>
+          <div class="slider-row">
+            <div class="slider-head">
+              <label for="qc-horizon">Primary Goal Horizon</label>
+              <strong id="qc-hor-val">10 Years</strong>
+            </div>
+            <input type="range" id="qc-horizon" min="2" max="25" step="1" value="10" />
+          </div>
+          <div class="result-banner">
+            <div>
+              <div class="metric-lbl">9-Month Liquid Runway</div>
+              <div class="metric-val" id="qc-runway" style="color:var(--brand-accent);">—</div>
+            </div>
+            <div>
+              <div class="metric-lbl">Indicative Equity Band</div>
+              <div class="metric-val" id="qc-band" style="font-size:1.05rem;">—</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Research Brief Reader Modal -->
+  <div class="modal-backdrop" id="brief-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:1rem; margin-bottom:1rem;">
+        <span class="tag" id="modal-cat">Category</span>
+        <button type="button" class="menu-toggle" id="modal-close" aria-label="Close brief">✕</button>
+      </div>
+      <h2 id="modal-title" style="font-family:var(--font-display); font-size:2rem; line-height:1.12; margin:0 0 1rem;"></h2>
+      <p id="modal-body" style="color:var(--text-secondary); font-size:0.98rem; line-height:1.7; margin:0 0 1.25rem;"></p>
+      <div style="background:var(--bg-surface-alt); padding:1.1rem; border-radius:var(--radius-md); border:1px solid var(--border-hairline);">
+        <div class="mono" style="font-size:0.75rem; color:var(--brand-accent); margin-bottom:0.5rem;">KEY FIDUCIARY TAKEAWAYS</div>
+        <ul id="modal-takeaways" style="margin:0; padding-left:1.15rem; font-size:0.9rem; color:var(--text-secondary); display:grid; gap:0.4rem;"></ul>
+      </div>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+  <script type="module" src="scripts/app.js"></script>
+</body>
+</html>

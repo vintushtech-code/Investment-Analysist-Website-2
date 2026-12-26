@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Start Fiduciary Enquiry — Sankalp Fiduciary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="site-top-strip"></div>
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container hero-grid" style="align-items:start;">
+        <!-- Left: Intake Form -->
+        <div>
+          <div class="eyebrow">Fiduciary Discovery Intake</div>
+          <h1 class="display-title">Begin with a 30-minute <em>fit</em> conversation.</h1>
+          <p class="lead" style="margin-bottom:1.75rem;">
+            We take on a capped number of new families each quarter so every client works directly with Principal Officer Arvind Narayanan. Share your context below to prepare your discovery brief.
+          </p>
+
+          <form id="enquiry-form" class="card">
+            <div class="form-grid form-grid-2">
+              <div class="field">
+                <label for="fullName">Full Name *</label>
+                <input type="text" id="fullName" name="fullName" required placeholder="e.g., Siddharth Menon" />
+              </div>
+              <div class="field">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required placeholder="name@domain.com" />
+              </div>
+              <div class="field">
+                <label for="phone">Phone / WhatsApp *</label>
+                <input type="tel" id="phone" name="phone" required placeholder="+91 98XXX XXXXX" />
+              </div>
+              <div class="field">
+                <label for="residency">Tax Residency</label>
+                <select id="residency" name="residency">
+                  <option value="Resident Indian">Resident Indian</option>
+                  <option value="NRI (GCC / SG / UK)">NRI (GCC / Singapore / UK)</option>
+                  <option value="NRI (US / Canada)">NRI (US / Canada)</option>
+                  <option value="Returning NRI (RNOR)">Returning NRI (RNOR)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="mandate">Preferred Mandate</label>
+                <select id="mandate" name="mandate">
+                  <option value="Foundation Financial Plan (₹28,000)">Foundation Financial Plan (₹28,000)</option>
+                  <option value="Comprehensive Wealth Mandate (₹54,000)">Comprehensive Wealth Mandate (₹54,000)</option>
+                  <option value="Private Family & NRI Desk (0.85% AUA)">Private Family & NRI Desk (0.85% AUA)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="surplus">Investable Portfolio / Base</label>
+                <select id="surplus" name="surplus">
+                  <option value="₹15L – ₹50L">₹15L – ₹50L</option>
+                  <option value="₹50L – ₹1.5 Cr">₹50L – ₹1.5 Cr</option>
+                  <option value="₹1.5 Cr – ₹5 Cr">₹1.5 Cr – ₹5 Cr</option>
+                  <option value="₹5 Cr+">₹5 Cr+</option>
+                </select>
+              </div>
+              <div class="field" style="grid-column:1 / -1;">
+                <label for="horizon">Primary Financial Goal &amp; Horizon</label>
+                <select id="horizon" name="horizon">
+                  <option value="Retirement & Financial Independence (10+ Years)">Retirement &amp; Financial Independence (10+ Years)</option>
+                  <option value="Portfolio Consolidation & Direct-Plan Migration">Portfolio Consolidation &amp; Direct-Plan Migration</option>
+                  <option value="Pre-Retirement 3-Bucket Income Setup (2–5 Years)">Pre-Retirement 3-Bucket Income Setup (2–5 Years)</option>
+                  <option value="RSU / ESOP Diversification & Tax Planning">RSU / ESOP Diversification &amp; Tax Planning</option>
+                </select>
+              </div>
+              <div class="field" style="grid-column:1 / -1;">
+                <label for="notes">Key Questions or Current Portfolio Context</label>
+                <textarea id="notes" name="notes" rows="4" placeholder="Briefly describe your existing investments, goals, or specific challenges..."></textarea>
+              </div>
+            </div>
+            <div style="margin-top:1.25rem; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem;">
+              <span style="font-size:0.78rem; color:var(--text-muted);">No spam. No product sales calls. 100% confidential.</span>
+              <button type="submit" class="btn btn-primary">Prepare Discovery Brief →</button>
+            </div>
+          </form>
+
+          <div id="enquiry-confirmation" class="card" style="display:none; margin-top:1.5rem; border-color:var(--brand-accent);"></div>
+        </div>
+
+        <!-- Right: Office & Pre-Call Checklist -->
+        <aside style="display:grid; gap:1.5rem;">
+          <div class="card">
+            <div class="eyebrow" style="margin-bottom:0.5rem;">Direct Desk</div>
+            <h3 style="margin:0 0 0.75rem;">Registered Office &amp; Hours</h3>
+            <p style="font-size:0.9rem; color:var(--text-secondary); margin:0 0 0.85rem;">
+              Level 4, Menon Chambers, MG Road,<br/>
+              Kochi, Kerala — 682016, India
+            </p>
+            <div class="mono" style="font-size:0.85rem; display:grid; gap:0.35rem;">
+              <div>Tel: +91 484 402 7190</div>
+              <div>Email: <a href="mailto:advisory@sankalpfiduciary.in" class="strip-link">advisory@sankalpfiduciary.in</a></div>
+              <div style="color:var(--text-muted);">Hours: Mon–Fri, 9:30 AM – 6:00 PM IST</div>
+            </div>
+          </div>
+
+          <div class="card" style="background:var(--bg-surface-alt);">
+            <div class="eyebrow" style="margin-bottom:0.5rem;">Preparation</div>
+            <h3 style="margin:0 0 0.65rem;">What to Keep Handy for Call 1</h3>
+            <ul style="padding-left:1.15rem; font-size:0.88rem; color:var(--text-secondary); display:grid; gap:0.5rem; margin:0;">
+              <li>Approximate monthly post-tax household income &amp; fixed expenses.</li>
+              <li>Broad list of existing MFs, stocks, FDs, EPF/PPF, and active home/auto EMIs.</li>
+              <li>Top 3–4 financial milestones with target years.</li>
+              <li><em>Note:</em> Do not share account passwords or sensitive IDs during the introductory call.</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script type="module" src="scripts/app.js"></script>
+</body>
+</html>

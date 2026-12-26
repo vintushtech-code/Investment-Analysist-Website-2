@@ -32,6 +32,18 @@ A multi-page, zero-dependency, responsive web application for **Sankalp Fiduciar
 
 ---
 
+## One-Step Netlify Deploy
+This repository is pre-configured for **zero-build, one-step Netlify deployment**:
+1. In Netlify, choose **Add new site -> Import an existing project -> GitHub**.
+2. Select `vintushtech-code/Investment-Analysist-Website-2`.
+3. Leave **Build command** blank and **Publish directory** as `.` (auto-detected via [`netlify.toml`](netlify.toml)).
+4. Click **Deploy site**.
+
+Includes:
+- [`netlify.toml`](netlify.toml) — Clean URL rewrites (`/advisory`, `/methodology`, `/insights`, `/compliance`, `/enquiry`), security headers, and asset caching.
+- [`404.html`](404.html) — Branded fallback page.
+- **Netlify Forms** — Enabled on `enquiry.html` (`data-netlify="true"`).
+
 ## Local Preview
 
 ```bash

@@ -26,7 +26,11 @@
             We take on a capped number of new families each quarter so every client works directly with Principal Officer Arvind Narayanan. Share your context below to prepare your discovery brief.
           </p>
 
-          <form id="enquiry-form" class="card">
+          <form id="enquiry-form" name="fiduciary-enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="card">
+            <input type="hidden" name="form-name" value="fiduciary-enquiry" />
+            <p style="display:none;">
+              <label>Leave blank: <input name="bot-field" /></label>
+            </p>
             <div class="form-grid form-grid-2">
               <div class="field">
                 <label for="fullName">Full Name *</label>

@@ -412,13 +412,23 @@ function initEnquiryForm() {
   if (!form) return;
   const output = document.getElementById('enquiry-confirmation');
 
-  form.addEventListener('submit', (e) => {
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
     const data = new FormData(form);
     const name = data.get('fullName');
     const mandate = data.get('mandate');
     const horizon = data.get('horizon');
     const surplus = data.get('surplus');
+
+    try {
+      await fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(data).toString(),
+      });
+    } catch (_) {
+      // Local static preview fallback; Netlify captures POST in production.
+    }
 
     if (output) {
       output.style.display = 'block';

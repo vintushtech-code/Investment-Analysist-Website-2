@@ -1,163 +1,337 @@
-/**
- * Sankalp Fiduciary — Central Site, Advisory & SEBI Compliance Configuration
- */
+// vintushtech - Ongoing Audits & Compliance Software Demo Configuration
+// All records, deadlines, pre-check IDs, and logs below are illustrative sample data.
+
 export const SITE_CONFIG = {
   brand: {
-    name: "Sankalp Fiduciary",
-    shortName: "Sankalp",
-    monogram: "S",
-    tagline: "Fee-Only Investment Advisory & Wealth Architecture",
-    city: "Kochi, Kerala",
-    foundedYear: 2020,
+    name: "vintushtech",
+    badge: "vintushtech | Ongoing Audits & Compliance Software Demo",
+    productTitle: "Ongoing Audits & Compliance Software",
+    logoUrl: "https://vintushtech.com/static/website/images/favicon-64.png",
+    homeUrl: "https://vintushtech.com/",
+    contactUrl: "https://vintushtech.com/contact/",
+    serviceScopeUrl: "https://vintushtech.com/services/sebi-audit-compliance-software/",
+    demosUrl: "https://vintushtech.com/demos/",
+    kpRegTechUrl: "https://www.kpregtech.com/services/",
+    serviceDisclaimer:
+      "Software designed to support annual RA and IA compliance workflows, Advertisement Code and BASL/RAASB checks, automated filing reminders, and structured compliance record-keeping systems (this is software, not a professional audit).",
+    demoNoticeLead: "Demo Website -",
+    demoNoticeBody:
+      "This is a visual demonstration created by vintushtech (https://vintushtech.com/). All records, deadlines, pre-check IDs, and logs shown are illustrative sample data and should not be considered an official audit conclusion or regulatory advice.",
+    watermark: "ILLUSTRATIVE DEMO DATA - VINTUSHTECH",
+    portalNote: "Managed & automated inside your vintushtech admin portal."
   },
-  regulatory: {
-    registeredName: "Arvind Narayanan",
-    entityType: "Individual — Investment Adviser",
-    tradeName: "Sankalp Fiduciary",
-    sebiRegNo: "INA000038412",
-    iaasbMembership: "Membership No. 2849 (BSE Limited)",
-    validity: "18 August 2020 — Perpetual",
-    nismCert: "NISM-Series-X-A & X-B: Investment Adviser",
-    registeredAddress: "Level 4, Menon Chambers, MG Road, Kochi, Kerala — 682016, India",
-    principalOfficer: "Arvind Narayanan",
-    grievanceOfficer: "Lakshmi Menon",
-    circularRef: "Paragraph 1(xvii) of SEBI Master Circular for Investment Advisers dated 06 Feb 2026",
-    scoresUrl: "https://scores.sebi.gov.in/",
-    odrUrl: "https://smartodr.in/",
-  },
-  contact: {
-    phone: "+91 484 402 7190",
-    email: "advisory@sankalpfiduciary.in",
-    grievanceEmail: "grievance@sankalpfiduciary.in",
-    hours: "Mon–Fri, 9:30 AM – 6:00 PM IST",
-  },
-  complaintsCurrent: {
-    month: "December 2026",
-    pendingStart: 0,
-    received: 0,
-    resolved: 0,
-    pendingEnd: 0,
-    pendingOver3Months: 0,
-    avgResolutionDays: "0d",
-  },
-  complaintsHistory: [
-    { month: "December 2026", pendingStart: 0, received: 0, resolved: 0, pendingEnd: 0, over3m: 0, avgDays: "0 days" },
-    { month: "November 2026", pendingStart: 0, received: 1, resolved: 1, pendingEnd: 0, over3m: 0, avgDays: "4 days" },
-    { month: "October 2026", pendingStart: 0, received: 0, resolved: 0, pendingEnd: 0, over3m: 0, avgDays: "0 days" },
-    { month: "September 2026", pendingStart: 0, received: 0, resolved: 0, pendingEnd: 0, over3m: 0, avgDays: "0 days" },
-    { month: "August 2026", pendingStart: 0, received: 1, resolved: 1, pendingEnd: 0, over3m: 0, avgDays: "3 days" },
-    { month: "July 2026", pendingStart: 0, received: 0, resolved: 0, pendingEnd: 0, over3m: 0, avgDays: "0 days" },
-  ],
-  researchBriefs: [
+
+  auditChecklist: [
     {
-      id: "direct-vs-regular-drag",
-      category: "Fee Architecture",
-      readTime: "6 min read",
-      date: "Dec 2026",
-      title: "The 1.15% Silent Drag: Why Commissioned Regular Plans Erode Decade-Long Compounding",
-      summary: "An empirical breakdown of trail-commission compounding loss across ₹50L–₹3Cr Indian household portfolios over 15 years.",
-      takeaways: [
-        "A 1.10% annual trail commission compounds to 18–22% of terminal wealth over 15 years.",
-        "Switching to Direct Plans requires zero redemption when executed via systematic capital-gains harvesting.",
-        "Fee-only SEBI IAs decouple portfolio sizing from product incentives."
-      ],
-      body: "Most affluent Indian families believe mutual fund 'free advice' costs nothing. In practice, regular-plan equity funds embed 0.85% to 1.35% in annual trail commissions deducted daily from Net Asset Value (NAV). On a ₹1.5 Crore portfolio compounding at 12% gross, a 1.10% annual drag removes over ₹44 Lakhs of terminal wealth across 15 years. At Sankalp Fiduciary, every existing holding is audited for overlap, exit-load windows, and LTCG ₹1.25 Lakh annual exemption harvesting before transitioning to Direct Plans."
+      id: "AUD-01",
+      title: "Client KYC & Risk Profile Completeness",
+      description: "Verify KRA status, signed risk questionnaire, and periodic reassessment timestamps across active client records.",
+      workflows: ["RA", "IA"],
+      frequency: "Continuous / Annual",
+      status: "completed",
+      evidenceFile: "sample_kyc_kra_reconciliation_fy26.pdf",
+      verifiedAt: "2026-12-10 11:24 IST",
+      owner: "Compliance Ops"
     },
     {
-      id: "glidepath-retirement",
-      category: "Asset Allocation",
-      readTime: "8 min read",
-      date: "Nov 2026",
-      title: "Designing a Sequence-of-Returns Shield for Early Retirees (Age 45–58)",
-      summary: "How a 3-bucket liquidity ladder protects retirement corpus from a 30% equity drawdown in the first five years.",
-      takeaways: [
-        "Bucket 1 holds 36 months of living expenses in Arbitrage & T-Bill ladders.",
-        "Bucket 2 anchors 4–7 year inflation-indexed cash flows in short-duration sovereign debt.",
-        "Bucket 3 compounds remaining capital in low-turnover equity index & flexi-cap sleeves."
-      ],
-      body: "Sequence-of-returns risk—not average return—is what derails early retirements. Experiencing a -25% equity drawdown in Year 1 while withdrawing 4.5% annually permanently impairs portfolio longevity. By ring-fencing three years of post-tax expenses in low-volatility arbitrage and liquid sovereign instruments, retirees never sell equities during market stress, allowing the core growth sleeve time to recover."
+      id: "AUD-02",
+      title: "MITC E-Sign & Client Agreement Archive",
+      description: "Confirm executed Most Important Terms & Conditions (MITC) and scope agreements are hashed and indexed for 5-year retrieval.",
+      workflows: ["RA", "IA"],
+      frequency: "Per Onboarding",
+      status: "completed",
+      evidenceFile: "sample_mitc_esign_index_q3.json",
+      verifiedAt: "2026-12-14 16:05 IST",
+      owner: "Onboarding Desk"
     },
     {
-      id: "nri-fema-repatriation",
-      category: "Tax & Cross-Border",
-      readTime: "7 min read",
-      date: "Nov 2026",
-      title: "NRI NRE vs. NRO Structuring: Avoiding PFIC Traps and Double Taxation",
-      summary: "Practical framework for US, UK, and UAE-based NRIs allocating capital into Indian equities and sovereign debt.",
-      takeaways: [
-        "US/Canada NRIs face punitive PFIC taxation on Indian mutual funds unless structured via direct equity/PMS or compliant vehicles.",
-        "UAE & Singapore NRIs can leverage DTAA capital-gains reliefs with proper TRC documentation.",
-        "Maintain strict segregation between NRE (repatriable) and NRO (non-repatriable) folios."
-      ],
-      body: "Cross-border wealth management fails when domestic advisers apply resident-Indian templates to NRIs. For US-tax-resident NRIs, Indian mutual funds are classified as Passive Foreign Investment Companies (PFICs), triggering mark-to-market taxation on unrealized gains. Our advisory framework maps residency status, DTAA treaties, and FEMA repatriation limits before recommending a single rupee of deployment."
+      id: "AUD-03",
+      title: "Fee Cap / Billing Reconciliation Log",
+      description: "Reconcile billed invoices against SEBI fee ceiling modes (Fixed Fee or AUA cap), GST receipts, and refund trails.",
+      workflows: ["IA"],
+      frequency: "Quarterly / Annual",
+      status: "pending",
+      evidenceFile: "",
+      verifiedAt: "",
+      owner: "Finance & Compliance",
+      simulatedFile: "demo_ia_fee_cap_reconciliation_fy26.csv"
     },
     {
-      id: "debt-taxation-post-2023",
-      category: "Fixed Income",
-      readTime: "5 min read",
-      date: "Oct 2026",
-      title: "Post-Slab Debt Allocation: Arbitrage, Equity-Savings & Sovereign Strips Compared",
-      summary: "Optimizing post-tax fixed income yields for investors in the 30%+ surcharge bracket.",
-      takeaways: [
-        "Arbitrage funds retain equity taxation (12.5% LTCG / 20% STCG) with near-liquid volatility.",
-        "Equity Savings funds offer a balanced 65%+ gross equity floor for 3–5 year horizons.",
-        "RBI Floating Rate Bonds and Target Maturity G-Secs suit held-to-maturity liability matching."
-      ],
-      body: "With debt mutual funds taxed at marginal slab rates regardless of holding period, investors in the 30%–39% tax bracket lose nearly a third of fixed-deposit and debt-fund interest every year. Re-routing 1–3 year liquidity into SEBI-categorized Arbitrage funds and 3–5 year goals into Equity Savings structures preserves 140–210 bps in net post-tax yield."
+      id: "AUD-04",
+      title: "Research Rationale & Call Log Retention",
+      description: "Confirm every published recommendation links to a dated research rationale, analyst sign-off, and conflict disclosure.",
+      workflows: ["RA"],
+      frequency: "Continuous / Annual",
+      status: "pending",
+      evidenceFile: "",
+      verifiedAt: "",
+      owner: "Research Desk",
+      simulatedFile: "demo_ra_rationale_retention_pack.zip"
     },
     {
-      id: "portfolio-overlap-audit",
-      category: "Portfolio Hygiene",
-      readTime: "6 min read",
-      date: "Sep 2026",
-      title: "The 14-Fund Illusion: Why Owning Too Many Mutual Funds Creates Closet Indexing",
-      summary: "Forensic overlap analysis showing how 12+ equity schemes often collapse into the same 45 Nifty stocks at 1.4x cost.",
-      takeaways: [
-        "Beyond 4–5 well-selected equity funds, diversification benefits flatten while tracking error vanishes.",
-        "Overlap above 38% across large/flexi-cap funds signals redundant active fees.",
-        "Consolidation improves rebalancing speed and simplifies estate/nominee administration."
-      ],
-      body: "Retail and HNI portfolios frequently accumulate 12 to 20 mutual fund schemes over a decade of bank-RM pitches. Our forensic overlap audit consistently reveals 45%–62% stock duplication across those funds. Consolidating into 4–5 distinct style sleeves (Core Nifty/Large, Flexi-Cap, Mid-Cap, and International) lowers expense ratios and sharpens risk attribution."
+      id: "AUD-05",
+      title: "SCORES / SMART ODR Monthly Disclosures",
+      description: "Verify timely publication of the monthly investor complaint status table and active SCORES / SMART ODR portal links.",
+      workflows: ["RA", "IA"],
+      frequency: "Monthly (by 7th)",
+      status: "completed",
+      evidenceFile: "sample_scores_disclosure_nov26.pdf",
+      verifiedAt: "2026-12-06 09:42 IST",
+      owner: "Grievance Officer"
     },
     {
-      id: "behavioral-rebalancing",
-      category: "Behavioral Finance",
-      readTime: "5 min read",
-      date: "Aug 2026",
-      title: "Tolerance Bands Over Calendar Dates: Rules-Based Rebalancing in Volatile Cycles",
-      summary: "Why 5% asset-class drift bands outperform rigid annual calendar rebalancing during sharp market rallies.",
-      takeaways: [
-        "Threshold rebalancing (e.g., ±5% equity drift) captures mean-reversion without over-trading.",
-        "Fresh monthly SIPs are routed first to the underweight sleeve to minimize tax events.",
-        "Written Investment Policy Statements (IPS) eliminate panic selling during 15%+ corrections."
-      ],
-      body: "Human emotion peaks precisely when market valuations are most extreme. By encoding ±5% tolerance bands inside a signed Investment Policy Statement, rebalancing becomes mechanical rather than emotional—trimming overextended equity gains into sovereign debt during euphoria and deploying cash systematically during drawdowns."
+      id: "AUD-06",
+      title: "Advertisement Code Pre-Check Register Sync",
+      description: "Cross-check live YouTube, LinkedIn, Telegram, and webinar creatives against logged BASL / RAASB pre-check approval refs.",
+      workflows: ["RA", "IA"],
+      frequency: "Pre-Publication",
+      status: "pending",
+      evidenceFile: "",
+      verifiedAt: "",
+      owner: "Marketing Compliance",
+      simulatedFile: "demo_basl_raasb_ad_register_sync.json"
+    },
+    {
+      id: "AUD-07",
+      title: "Client Segregation & Non-Execution Attestation",
+      description: "Log periodic attestations confirming zero distribution commissions, custody isolation, and direct client bank settlement.",
+      workflows: ["IA"],
+      frequency: "Half-Yearly",
+      status: "completed",
+      evidenceFile: "sample_ia_segregation_attestation.pdf",
+      verifiedAt: "2026-12-02 14:18 IST",
+      owner: "Principal Officer"
+    },
+    {
+      id: "AUD-08",
+      title: "Conflict of Interest & Personal Trading Log",
+      description: "Review associate securities holdings and 30-day / 5-day black-out trading window logs against published research dates.",
+      workflows: ["RA"],
+      frequency: "Quarterly",
+      status: "pending",
+      evidenceFile: "",
+      verifiedAt: "",
+      owner: "Compliance Officer",
+      simulatedFile: "demo_ra_conflict_trading_log_q4.csv"
     }
   ],
-  faqs: [
+
+  adPresets: {
+    compliant: {
+      label: "Compliant Webinar Ad",
+      platform: "Webinar",
+      text:
+        "Educational Webinar: Understanding Risk Management & Portfolio Review Discipline\n\n" +
+        "Join our structured compliance-first learning session covering documentation standards, goal mapping, and regulatory safeguards.\n\n" +
+        "Entity Name: Sample Research Desk (DEMO-ENTITY)\n" +
+        "SEBI Registration No.: INH000000001 (Illustrative Sample)\n" +
+        "BASL / RAASB Pre-Check Ref: DEMO-RAASB-2026-0412\n\n" +
+        "Standard Warning: Investments in securities market are subject to market risks. Read all the related documents carefully before investing. Registration granted by SEBI and certification from NISM in no way guarantee performance of the intermediary or provide any assurance of returns to investors."
+    },
+    nonCompliant: {
+      label: "Non-Compliant WhatsApp Forward",
+      platform: "WhatsApp",
+      text:
+        "URGENT TIP!! Join our VIP Telegram & WhatsApp group today for Guaranteed 25% Returns every quarter!\n\n" +
+        "100% accuracy, risk-free doubling calls, assured profit with zero loss. India's #1 best advisor for sure shot multibagger picks.\n\n" +
+        "DM now before seats close!"
+    }
+  },
+
+  adArchive: [
     {
-      q: "How is a SEBI Registered Investment Adviser (IA) different from a Mutual Fund Distributor or Bank RM?",
-      a: "A SEBI Registered Investment Adviser (INA) is legally bound by a fiduciary standard under SEBI (Investment Advisers) Regulations, 2013. We cannot accept commissions, trail fees, or kickbacks from any AMC, insurer, or broker. We recommend strictly Direct Plans and are compensated solely by the transparent fee you pay us."
+      id: "AD-2026-109",
+      platform: "LinkedIn",
+      entityType: "IA",
+      title: "Quarterly Fee Transparency & Scope Carousel",
+      approvalRef: "DEMO-BASL-2026-1184",
+      timestamp: "2026-12-18 15:40 IST",
+      status: "Approved",
+      digest: "sha256:9f2c...d41a",
+      copy:
+        "Understand how annual fee documentation, MITC e-sign records, and conflict disclosures work before starting an engagement. SEBI Reg. No.: INA000000002 (Illustrative Sample). Investments in securities market are subject to market risks. Read all the related documents carefully before investing."
     },
     {
-      q: "Do you take custody of my money or ask for my demat login credentials?",
-      a: "Never. Your capital remains 100% in your own bank, demat, and MF Central / AMC accounts under your sole control. We provide written, timestamped execution roadmaps and review statements—you retain full custody and execution authority at all times."
+      id: "AD-2026-108",
+      platform: "YouTube",
+      entityType: "RA",
+      title: "Q3 Research Methodology Walkthrough Video",
+      approvalRef: "DEMO-RAASB-2026-0921",
+      timestamp: "2026-12-11 10:12 IST",
+      status: "Approved",
+      digest: "sha256:4b8e...7c90",
+      copy:
+        "This educational walkthrough explains our valuation checklist and documentation workflow without stock recommendations. SEBI Reg. No.: INH000000001 (Illustrative Sample). Registration granted by SEBI does not guarantee performance or assure returns."
     },
     {
-      q: "What are the SEBI-mandated fee caps for Investment Advisers?",
-      a: "Under SEBI regulations, an Investment Adviser can charge either under the Fixed-Fee mode (capped at ₹1,51,000 per family per annum) or the Assets Under Advice (AUA) mode (capped at 2.5% per annum of AUA). Both modes cannot be charged simultaneously on the same client assets."
+      id: "AD-2026-107",
+      platform: "Telegram",
+      entityType: "RA",
+      title: "Official Channel Disclaimer & Schedule Pin",
+      approvalRef: "DEMO-RAASB-2026-0877",
+      timestamp: "2026-12-03 18:05 IST",
+      status: "Approved",
+      digest: "sha256:7d11...2f0e",
+      copy:
+        "Official announcement channel for research report release schedules and grievance redressal links (SCORES / SMART ODR). SEBI Reg. No.: INH000000001 (Illustrative Sample). Securities market investments are subject to market risks."
     },
     {
-      q: "What is the minimum portfolio size or surplus required to engage Sankalp Fiduciary?",
-      a: "Our Foundation Financial Plan has no minimum AUA requirement and is ideal for salaried professionals building their first ₹10L–₹50L corpus. Our Comprehensive Wealth Mandate is tailored for families with ₹50L+ in investable assets or ₹2L+/month in investable surplus."
+      id: "AD-2026-106",
+      platform: "Webinar",
+      entityType: "IA",
+      title: "Annual Compliance Checklist Live Briefing",
+      approvalRef: "DEMO-BASL-2026-0804",
+      timestamp: "2026-11-26 11:30 IST",
+      status: "Approved",
+      digest: "sha256:2a5f...81bc",
+      copy:
+        "Educational briefing on KYC hygiene, MITC records, and annual filing calendars. SEBI Reg. No.: INA000000002 (Illustrative Sample). Investments in securities market are subject to market risks. Read all the related documents carefully before investing."
+    }
+  ],
+
+  filingReminders: [
+    {
+      id: "REM-01",
+      cycle: "Monthly",
+      title: "Monthly Complaint Table (SCORES / SMART ODR)",
+      authority: "SEBI / Portal Disclosure",
+      dueDate: "2027-01-07",
+      status: "Due Soon",
+      emailEnabled: true,
+      whatsappEnabled: true,
+      scheduleLabel: "T-7, T-3, T-1 days",
+      emailPreview:
+        "Subject: [Reminder] Monthly SCORES / SMART ODR Complaint Table due 07 Jan 2027\nHi Compliance Team, this is an automated reminder from vintushtech. Please upload the verified December 2026 complaint summary table to your website and confirm archive hash before 07 Jan 2027.",
+      whatsappPreview:
+        "vintushtech Reminder: Monthly SCORES / SMART ODR complaint table is due on 07 Jan 2027. Reply inside your admin portal once published to lock the timestamped proof."
     },
     {
-      q: "How do you handle existing Regular Mutual Funds, ULIPs, or legacy stocks?",
-      a: "During Stage 2 (Forensic Portfolio Audit), we analyze every legacy holding for exit loads, lock-in periods, and Short/Long-Term Capital Gains impact. We design a phased, tax-efficient transition schedule rather than recommending abrupt, tax-heavy liquidations."
+      id: "REM-02",
+      cycle: "Quarterly",
+      title: "Quarterly Fee Cap & Reconciliation Snapshot",
+      authority: "IA / Internal Control",
+      dueDate: "2027-01-15",
+      status: "Upcoming",
+      emailEnabled: true,
+      whatsappEnabled: false,
+      scheduleLabel: "T-10, T-2 days",
+      emailPreview:
+        "Subject: [Reminder] Q3 FY27 Fee Reconciliation Snapshot due 15 Jan 2027\nHi Finance & Compliance, reconcile billed invoices against active client fee caps and attach GST summary sheets inside your structured record vault.",
+      whatsappPreview:
+        "vintushtech Reminder: Q3 FY27 fee cap reconciliation snapshot is scheduled for 15 Jan 2027. Upload signed CSV ledger to mark Q3 verified."
     },
     {
-      q: "Can NRIs (US, UK, UAE, Singapore) engage your advisory services?",
-      a: "Yes. We advise NRIs across GCC, UK, Singapore, and Europe on NRE/NRO structuring and India-domiciled goals, and provide specialized non-PFIC direct-equity/structuring frameworks for US/Canada-based NRIs."
+      id: "REM-03",
+      cycle: "Half-Yearly",
+      title: "Half-Yearly RAASB / IAASB Periodic Reporting",
+      authority: "RAASB / IAASB",
+      dueDate: "2027-04-15",
+      status: "Scheduled",
+      emailEnabled: true,
+      whatsappEnabled: true,
+      scheduleLabel: "T-30, T-14, T-3 days",
+      emailPreview:
+        "Subject: [Reminder] Half-Yearly RAASB / IAASB Periodic Filing Window\nHi Principal Officer, your half-yearly activity metrics, client count summary, and ad pre-check archive pack are ready for pre-review prior to portal filing.",
+      whatsappPreview:
+        "vintushtech Reminder: Half-yearly RAASB / IAASB periodic filing window opens soon (due 15 Apr 2027). Export Pack preview is available in your dashboard."
+    },
+    {
+      id: "REM-04",
+      cycle: "Annual",
+      title: "Annual Statutory Compliance Audit Readiness Pack",
+      authority: "Statutory Auditor / SEBI",
+      dueDate: "2027-09-30",
+      status: "Scheduled",
+      emailEnabled: true,
+      whatsappEnabled: true,
+      scheduleLabel: "T-45, T-15, T-5 days",
+      emailPreview:
+        "Subject: [Reminder] Annual Compliance Audit Bundle (FY 2026-27)\nHi Team, start locking your 5-year KYC, MITC, research rationale, and ad archive folders ahead of the 30 Sep 2027 statutory audit cycle. Coordinate final review with your independent auditor (e.g., KP RegTech).",
+      whatsappPreview:
+        "vintushtech Reminder: FY 2026-27 Annual Audit deadline is 30 Sep 2027. Generate your structured Audit Export Pack from the vault for external auditor review."
+    }
+  ],
+
+  vaultRecords: [
+    {
+      id: "REC-8904",
+      category: "KYC & Risk Profiles",
+      maskedClientId: "CL-****-4821",
+      document: "KRA Verified KYC + Signed Risk Profile v2.pdf",
+      createdDate: "2026-12-12",
+      retainUntil: "2031-12-12",
+      status: "Locked (5-Yr)",
+      checksum: "8a1f...90c2"
+    },
+    {
+      id: "REC-8903",
+      category: "Signed Agreements / MITC",
+      maskedClientId: "CL-****-7319",
+      document: "MITC Terms & Fee Schedule E-Sign Packet.pdf",
+      createdDate: "2026-12-09",
+      retainUntil: "2031-12-09",
+      status: "Locked (5-Yr)",
+      checksum: "3c7b...14e8"
+    },
+    {
+      id: "REC-8902",
+      category: "Research Rationales & Call Logs",
+      maskedClientId: "BATCH-RA-114",
+      document: "Dated Research Rationale Note + Analyst Sign-off.pdf",
+      createdDate: "2026-12-05",
+      retainUntil: "2031-12-05",
+      status: "Locked (5-Yr)",
+      checksum: "6d2e...55af"
+    },
+    {
+      id: "REC-8901",
+      category: "Grievance Register",
+      maskedClientId: "GRV-****-0042",
+      document: "Monthly SCORES / SMART ODR Zero-Pending Log.csv",
+      createdDate: "2026-12-01",
+      retainUntil: "2031-12-01",
+      status: "Locked (5-Yr)",
+      checksum: "1e9d...a730"
+    },
+    {
+      id: "REC-8900",
+      category: "KYC & Risk Profiles",
+      maskedClientId: "CL-****-1590",
+      document: "Annual Re-KYC & Risk Tolerance Refresh.pdf",
+      createdDate: "2026-11-24",
+      retainUntil: "2031-11-24",
+      status: "Locked (5-Yr)",
+      checksum: "5f0a...c281"
+    },
+    {
+      id: "REC-8899",
+      category: "Signed Agreements / MITC",
+      maskedClientId: "CL-****-6044",
+      document: "Onboarding Agreement + Conflict Disclosure.pdf",
+      createdDate: "2026-11-18",
+      retainUntil: "2031-11-18",
+      status: "Locked (5-Yr)",
+      checksum: "9b4c...07de"
+    },
+    {
+      id: "REC-8898",
+      category: "Research Rationales & Call Logs",
+      maskedClientId: "CL-****-9127",
+      document: "Advisory Call Summary & Timestamped Audit Note.json",
+      createdDate: "2026-11-14",
+      retainUntil: "2031-11-14",
+      status: "Locked (5-Yr)",
+      checksum: "2d8f...e914"
+    },
+    {
+      id: "REC-8897",
+      category: "Grievance Register",
+      maskedClientId: "GRV-****-0041",
+      document: "Escalation Matrix & Closure Acknowledgement.pdf",
+      createdDate: "2026-11-04",
+      retainUntil: "2031-11-04",
+      status: "Locked (5-Yr)",
+      checksum: "7a3c...4b62"
     }
   ]
 };

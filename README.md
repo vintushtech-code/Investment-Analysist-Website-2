@@ -1,48 +1,27 @@
-# Sankalp Fiduciary — SEBI Registered Investment Adviser Website (`IA-2`)
+# vintushtech - Ongoing Audits & Compliance Software Demo
 
-A multi-page, zero-dependency, responsive web application for **Sankalp Fiduciary** (`Sankalp Wealth & Investment Advisory`), an independent fee-only SEBI Registered Investment Adviser (`INA000038412`, IAASB BSE Membership `2849`).
+Interactive live software demonstration for **vintushtech** (`https://vintushtech.com/services/sebi-audit-compliance-software/`).
 
----
+> Software designed to support annual RA and IA compliance workflows, Advertisement Code and BASL/RAASB checks, automated filing reminders, and structured compliance record-keeping systems (this is software, not a professional audit).
 
-## Aesthetic & Responsive Engineering
-- **Sovereign Alabaster & Obsidian Pine Palette:** Warm Alabaster (`#F6F5F1`), Deep Obsidian Pine (`#0E2923`), Sage-Jade (`#1F5E4E`), and Oxblood Crimson (`#9E2A2B`) with a persistent Dark Mode (`#0B0F0E`) and `A- / A / A+` font-scale accessibility controls.
-- **Zero Horizontal Clipping (`320px` – `1920px+`):** Built with `overflow-x: clip`, `min-width: 0` grid/flex safety, wrapping SEBI monthly complaints ticker, adaptive desktop header, and a slide-over mobile navigation drawer below `1024px`.
-- **Typography:** `Instrument Serif` (display) + `Plus Jakarta Sans` (UI/body) + `IBM Plex Mono` (`tabular-nums` for INR figures, CAGRs, and SEBI registration IDs).
+> **Demo Website -** This is a visual demonstration created by **vintushtech** (`https://vintushtech.com/`). All records, deadlines, pre-check IDs, and logs shown are illustrative sample data and should not be considered an official audit conclusion or regulatory advice.
 
 ---
 
-## Multi-Page Architecture
+## Core Interactive Pillars
 
-| Page | Purpose & Interactive Features |
-| :--- | :--- |
-| [`index.html`](index.html) | Fiduciary thesis, **15-Year Commission Drag Simulator**, 4 Diagnostic Pillars, Fee-Only vs. Commission Distributor table, and 4 Client Archetypes. |
-| [`advisory.html`](advisory.html) | 3 Advisory Mandates, **SEBI Statutory Fee-Cap Estimator** (Fixed Fee vs. 2.5% AUA ceiling), Sample Investment Policy Statement (IPS), and 6-item FAQ Accordion. |
-| [`methodology.html`](methodology.html) | 6-Stage Fiduciary Protocol (Day 1 to Ongoing), 4-Tier Risk Calibration Matrix, and Governance Exclusion Rules. |
-| [`insights.html`](insights.html) | Filterable 6-Brief Research Library with full-text reader modal, 4-Module Investor Curriculum, and **Emergency Runway & Equity Band Quick-Check**. |
-| [`compliance.html`](compliance.html) | Paragraph 1(xvii) SEBI Master Circular (06 Feb 2026) Registration Particulars, 6-Month Investor Complaints Ledger, SEBI Investor Charter, and 3-Level Escalation Matrix. |
-| [`enquiry.html`](enquiry.html) | Structured Fiduciary Discovery Intake Form with live brief summary, Kochi Office Coordinates, and Pre-Call Checklist. |
-
----
-
-## Documentation Files
-- [`prompt.md`](prompt.md) — Reusable master build prompt.
-- [`design.md`](design.md) — Design system tokens, typography scale, and responsive rules.
-- [`implementation.md`](implementation.md) — File map and verification checklist.
-- [`content-and-compliance.md`](content-and-compliance.md) — SEBI IA Master Circular mapping and content inventory.
+1. **Annual Audits (`Annual RA & IA Compliance Workflows`)**
+   - Filterable checklist (`All`, `RA Workflow`, `IA Workflow`, `Completed`, `Pending`).
+   - Interactive `Simulate Evidence Upload (Demo)` and `Mark Verified` actions updating the Audit Readiness `%` bar live.
+2. **Ad Code Checks (`Advertisement Code & BASL / RAASB Pre-Check Archive`)**
+   - Live rule-based Ad Compliance Checker with `Compliant Webinar Ad` and `Non-Compliant "Guaranteed 25% Returns" WhatsApp Forward` presets.
+   - Searchable BASL / RAASB pre-check archive table with clickable `View Archived Proof` modal.
+3. **Automated Filing Reminders & Structured Records (`5-Year Record-Keeping Vault`)**
+   - Upcoming SEBI monthly, quarterly, half-yearly (RAASB/IAASB), and annual audit deadlines with interactive `Email / WhatsApp Reminder Rule` preview toggles.
+   - Filterable 5-year compliance vault with privacy-masked client IDs.
+   - 1-click `Generate Audit Export Pack` modal previewing `01_Annual_Audit_Checklist`, `02_BASL_RAASB_Ad_Archive`, `03_KYC_MITC_Records`, and `04_Complaint_History` with real watermarked CSV and JSON downloads (`ILLUSTRATIVE DEMO DATA - VINTUSHTECH`).
 
 ---
-
-## One-Step Netlify Deploy
-This repository is pre-configured for **zero-build, one-step Netlify deployment**:
-1. In Netlify, choose **Add new site -> Import an existing project -> GitHub**.
-2. Select `vintushtech-code/Investment-Analysist-Website-2`.
-3. Leave **Build command** blank and **Publish directory** as `.` (auto-detected via [`netlify.toml`](netlify.toml)).
-4. Click **Deploy site**.
-
-Includes:
-- [`netlify.toml`](netlify.toml) — Clean URL rewrites (`/advisory`, `/methodology`, `/insights`, `/compliance`, `/enquiry`), security headers, and asset caching.
-- [`404.html`](404.html) — Branded fallback page.
-- **Netlify Forms** — Enabled on `enquiry.html` (`data-netlify="true"`).
 
 ## Local Preview
 
@@ -54,5 +33,12 @@ Then open `http://127.0.0.1:8192/index.html`.
 
 ---
 
-## Customization
-Edit [`config/site.config.js`](config/site.config.js) to update the registered name, SEBI registration number, IAASB membership, contact details, monthly complaints ledger, research briefs, or FAQs across all 6 pages simultaneously.
+## Netlify Deployment
+
+Zero-build static deployment configured via `netlify.toml`. Leave build command blank and set publish directory to `.`.
+
+---
+
+## Partner Clarification
+
+`vintushtech` provides the ongoing compliance software while **KP RegTech** supports statutory annual audits and regulatory advisory (`https://www.kpregtech.com/services/`).

@@ -1,244 +1,458 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sankalp Fiduciary — SEBI Registered Investment Adviser (INA000038412)</title>
-  <meta name="description" content="Fee-only, conflict-free investment advisory and wealth architecture by Arvind Narayanan, SEBI Registered Investment Adviser INA000038412." />
+  <title>vintushtech | Ongoing Audits &amp; Compliance Software Demo</title>
+  <meta name="description" content="Software designed to support annual RA and IA compliance workflows, Advertisement Code and BASL/RAASB checks, automated filing reminders, and structured compliance record-keeping systems (this is software, not a professional audit)." />
+  <link rel="icon" type="image/x-icon" href="https://vintushtech.com/static/website/images/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="64x64" href="https://vintushtech.com/static/website/images/favicon-64.png" />
+  <link rel="apple-touch-icon" href="https://vintushtech.com/static/website/images/favicon-64.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles/tokens.css" />
   <link rel="stylesheet" href="styles/main.css" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
-  <div id="site-top-strip"></div>
-  <div id="site-header"></div>
+
+  <!-- Top Demo Notice Bar -->
+  <div class="demo-bar" role="region" aria-label="Demo website notice">
+    <div class="container demo-bar-inner">
+      <p style="margin:0;">
+        <strong>Demo Website -</strong> This is a visual demonstration created by <strong>vintushtech</strong> (<a href="https://vintushtech.com/" target="_blank" rel="noopener noreferrer">https://vintushtech.com/</a>). All records, deadlines, pre-check IDs, and logs shown are illustrative sample data and should not be considered an official audit conclusion or regulatory advice.
+      </p>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="https://vintushtech.com/" target="_blank" rel="noopener noreferrer" aria-label="vintushtech Home">
+        <img class="brand-logo" src="https://vintushtech.com/static/website/images/favicon-64.png" width="28" height="28" alt="vintushtech logo" />
+        <span class="brand-badge">vintushtech | Ongoing Audits &amp; Compliance Software Demo</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary sections">
+        <a class="nav-link" href="#annual-audits">Annual Audits</a>
+        <a class="nav-link" href="#ad-code-checks">Ad Code Checks</a>
+        <a class="nav-link" href="#filing-reminders">Filing Reminders</a>
+        <a class="nav-link" href="#structured-records">Structured Records</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-outline btn-sm" href="https://vintushtech.com/demos/" target="_blank" rel="noopener noreferrer">All Live Demos</a>
+        <a class="btn btn-primary btn-sm" href="https://vintushtech.com/contact/" target="_blank" rel="noopener noreferrer">Book 30-Min Consultation</a>
+      </div>
+
+      <button class="mobile-toggle" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <div class="container">
+        <div class="mobile-drawer-links">
+          <a href="#annual-audits">Annual Audits</a>
+          <a href="#ad-code-checks">Ad Code Checks</a>
+          <a href="#filing-reminders">Filing Reminders</a>
+          <a href="#structured-records">Structured Records</a>
+        </div>
+        <div class="mobile-drawer-actions">
+          <a class="btn btn-primary" href="https://vintushtech.com/contact/" target="_blank" rel="noopener noreferrer">Book 30-Min Consultation</a>
+          <a class="btn btn-outline" href="https://vintushtech.com/demos/" target="_blank" rel="noopener noreferrer">All Live Demos</a>
+        </div>
+      </div>
+    </div>
+  </header>
 
   <main id="main-content">
-    <!-- Hero Section -->
-    <section class="section">
-      <div class="container hero-grid">
-        <div>
-          <div class="eyebrow">SEBI Registered Investment Adviser · INA000038412</div>
-          <h1 class="display-title">Build your wealth with a <em>written mandate</em>, not with market noise.</h1>
-          <p class="lead">
-            Enduring family wealth is built through disciplined cash-flow architecture, direct-plan asset allocation, and tax-aware rebalancing. We advise you under a strict statutory fiduciary standard—for a transparent fee you pay us directly, with zero commissions.
-          </p>
-          <div class="hero-actions">
-            <a href="enquiry.html" class="btn btn-primary">Schedule Discovery Call →</a>
-            <a href="advisory.html" class="btn btn-outline">Inspect Fee Structure</a>
-          </div>
-          <div class="hero-metrics">
-            <div class="metric-cell">
-              <div class="metric-val">0.00%</div>
-              <div class="metric-lbl">Product Commissions</div>
-            </div>
-            <div class="metric-cell">
-              <div class="metric-val">100%</div>
-              <div class="metric-lbl">Direct-Plan Execution</div>
-            </div>
-            <div class="metric-cell">
-              <div class="metric-val">BSE 2849</div>
-              <div class="metric-lbl">IAASB Enlisted</div>
-            </div>
-            <div class="metric-cell">
-              <div class="metric-val">0 Pending</div>
-              <div class="metric-lbl">SEBI Complaints</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Interactive Fee-Drag Simulator -->
-        <div class="sim-box" aria-label="Interactive Direct vs Regular Plan Compounding Simulator">
-          <div class="eyebrow" style="margin-bottom:0.4rem;">Interactive Diagnostic</div>
-          <h2 style="font-size:1.35rem; margin:0 0 0.4rem;">15-Year Commission Drag Simulator</h2>
-          <p style="font-size:0.86rem; color:var(--text-secondary); margin:0 0 1.25rem;">
-            See how a typical 1.10% regular-plan trail commission impacts terminal wealth vs. Direct-Plan fiduciary structuring (illustrative 12% gross CAGR).
-          </p>
-
-          <div class="slider-row">
-            <div class="slider-head">
-              <label for="sim-corpus">Investable Portfolio</label>
-              <strong id="sim-corpus-val">₹1.50 Cr</strong>
-            </div>
-            <input type="range" id="sim-corpus" min="15" max="500" step="5" value="150" />
-          </div>
-
-          <div class="slider-row">
-            <div class="slider-head">
-              <label for="sim-years">Compounding Horizon</label>
-              <strong id="sim-years-val">15 Years</strong>
-            </div>
-            <input type="range" id="sim-years" min="5" max="30" step="1" value="15" />
-          </div>
-
-          <div class="slider-row">
-            <div class="slider-head">
-              <label for="sim-drag">Trail Commission / Expense Drag</label>
-              <strong id="sim-drag-val">1.10% p.a.</strong>
-            </div>
-            <input type="range" id="sim-drag" min="0.5" max="1.75" step="0.05" value="1.10" />
-          </div>
-
-          <div class="result-banner">
-            <div>
-              <div class="metric-lbl">Direct-Plan Corpus</div>
-              <div class="metric-val" id="out-direct" style="color:var(--brand-accent);">—</div>
-            </div>
-            <div>
-              <div class="metric-lbl">Regular-Plan Corpus</div>
-              <div class="metric-val" id="out-regular">—</div>
-            </div>
-            <div>
-              <div class="metric-lbl">Compounding Saved</div>
-              <div class="metric-val" id="out-saved" style="color:var(--status-crimson);">—</div>
-            </div>
-          </div>
-          <p style="font-size:0.74rem; color:var(--text-muted); margin:0.85rem 0 0;">
-            *Mathematical illustration only. Assumes constant 12% gross return before advisory/transaction costs. Securities investments are subject to market risks.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4 Diagnostic Pillars -->
-    <section class="section section-alt">
+    <!-- Hero -->
+    <section class="hero" id="overview">
       <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">Four Diagnostic Questions</div>
-          <h2 class="section-title">Clarity before a single rupee is deployed.</h2>
-          <p class="lead">Every family engagement begins by answering four structural questions in plain numbers—before any scheme, stock, or bond is discussed.</p>
+        <div class="hero-split">
+          <div class="hero-copy">
+            <div class="hero-tags" aria-label="Core software capabilities">
+              <span class="pill pill-dark">Annual Audits</span>
+              <span class="pill">Ad Code Checks</span>
+              <span class="pill">Structured Records</span>
+              <span class="pill">Automated Filing Reminders</span>
+            </div>
+
+            <h1 class="hero-title">Ongoing Audits &amp; Compliance Software</h1>
+
+            <p class="hero-desc">
+              Software designed to support annual RA and IA compliance workflows, Advertisement Code and BASL/RAASB checks, automated filing reminders, and structured compliance record-keeping systems (this is software, not a professional audit).
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://vintushtech.com/contact/" target="_blank" rel="noopener noreferrer">Deploy Compliance Software</a>
+              <a class="btn btn-outline" href="https://vintushtech.com/services/sebi-audit-compliance-software/" target="_blank" rel="noopener noreferrer">Explore Service Scope</a>
+              <a class="btn btn-ghost" href="#annual-audits">Try Live Workflows -&gt;</a>
+            </div>
+          </div>
+
+          <figure class="section-visual">
+            <img src="assets/images/hero-platform.jpg" width="1376" height="768" alt="Minimalist visual of vintushtech compliance platform cards and verification shield" />
+          </figure>
         </div>
-        <div class="grid-4">
-          <div class="grid-4-cell">
-            <div class="mono" style="font-size:0.74rem; color:var(--brand-accent); margin-bottom:0.5rem;">01 / CASH FLOW</div>
-            <h3 style="font-size:1.1rem; margin:0 0 0.5rem;">Where does my surplus go?</h3>
-            <p style="font-size:0.88rem; color:var(--text-secondary); margin:0;">
-              Post-tax income, fixed household burn, EMI drag, and true investable surplus mapped across a 12-month liquidity statement.
-            </p>
+
+        <div class="kpi-grid" aria-label="Live demo metrics">
+          <div class="kpi-card">
+            <div class="kpi-label">Audit Readiness</div>
+            <div class="kpi-value mono" id="kpi-readiness">50%</div>
+            <div class="kpi-sub" id="kpi-readiness-sub">4 of 8 controls verified</div>
           </div>
-          <div class="grid-4-cell">
-            <div class="mono" style="font-size:0.74rem; color:var(--brand-accent); margin-bottom:0.5rem;">02 / GOALS</div>
-            <h3 style="font-size:1.1rem; margin:0 0 0.5rem;">How much do I actually need?</h3>
-            <p style="font-size:0.88rem; color:var(--text-secondary); margin:0;">
-              Retirement independence, children’s higher education, and real estate milestones indexed to realistic 7%–9% inflation rates.
-            </p>
+          <div class="kpi-card">
+            <div class="kpi-label">Pending Audit Controls</div>
+            <div class="kpi-value mono" id="kpi-pending">4</div>
+            <div class="kpi-sub">Interactive demo checklist</div>
           </div>
-          <div class="grid-4-cell">
-            <div class="mono" style="font-size:0.74rem; color:var(--brand-accent); margin-bottom:0.5rem;">03 / PORTFOLIO AUDIT</div>
-            <h3 style="font-size:1.1rem; margin:0 0 0.5rem;">Am I invested efficiently?</h3>
-            <p style="font-size:0.88rem; color:var(--text-secondary); margin:0;">
-              Forensic check of existing mutual funds, ULIPs, ESOPs, and fixed deposits for hidden overlap, expense drag, and tax leakage.
-            </p>
+          <div class="kpi-card">
+            <div class="kpi-label">BASL / RAASB Pre-Checks</div>
+            <div class="kpi-value mono" id="kpi-ads">4</div>
+            <div class="kpi-sub">Timestamped ad archive</div>
           </div>
-          <div class="grid-4-cell">
-            <div class="mono" style="font-size:0.74rem; color:var(--brand-accent); margin-bottom:0.5rem;">04 / EXECUTION</div>
-            <h3 style="font-size:1.1rem; margin:0 0 0.5rem;">What do I execute next?</h3>
-            <p style="font-size:0.88rem; color:var(--text-secondary); margin:0;">
-              A crisp, prioritized action sequence you execute directly in your own demat and MF Central accounts—with zero custody risk.
-            </p>
+          <div class="kpi-card">
+            <div class="kpi-label">5-Year Vault Records</div>
+            <div class="kpi-value mono" id="kpi-records">8</div>
+            <div class="kpi-sub">Privacy-masked sample logs</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Fiduciary Comparison Table -->
-    <section class="section">
+    <!-- Pillar 1: Annual Audits -->
+    <section class="section" id="annual-audits">
       <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">The Fiduciary Difference</div>
-          <h2 class="section-title">Why SEBI-regulated fee-only advice matters.</h2>
-          <p class="lead">Understanding the structural incentive gap between a SEBI Registered Investment Adviser and a commission-compensated product distributor.</p>
+        <div class="section-split">
+          <div class="section-head-copy">
+            <span class="pill">Annual Audits</span>
+            <h2 class="section-title">Annual RA &amp; IA Compliance Workflows</h2>
+            <p class="section-desc">Track recurring statutory controls across Research Analyst and Investment Adviser cycles. Simulate evidence uploads and watch readiness update live.</p>
+            <div style="margin-top:0.85rem;">
+              <button type="button" class="btn btn-outline btn-sm" id="reset-audit-btn">Reset Demo Checklist</button>
+            </div>
+          </div>
+          <figure class="section-visual">
+            <img src="assets/images/annual-audits.jpg" width="1376" height="768" loading="lazy" alt="Minimalist visual of structured annual audit checklist folders and verification stamp" />
+          </figure>
         </div>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Dimension</th>
-                <th>Sankalp Fiduciary (SEBI IA · INA000038412)</th>
-                <th>Bank RM / Mutual Fund Distributor</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Legal Standard</strong></td>
-                <td><span class="tag">Fiduciary Duty</span> Bound by SEBI IA Regulations to act solely in client’s best interest.</td>
-                <td><span class="tag tag-slate">Suitability / Sales</span> Earns distribution margins from AMCs & insurers.</td>
-              </tr>
-              <tr>
-                <td><strong>Compensation Model</strong></td>
-                <td>Transparent, capped advisory fee paid directly by the client. Zero third-party payouts.</td>
-                <td>0.85% – 1.40% annual trail commissions embedded inside Regular Plan NAVs & ULIP charges.</td>
-              </tr>
-              <tr>
-                <td><strong>Product Universe</strong></td>
-                <td>Strictly Direct-Plan MFs, Sovereign Bonds, T-Bills, Arbitrage & low-cost Index sleeves.</td>
-                <td>Frequently skewed toward NFOs, high-commission thematic funds, and endowment policies.</td>
-              </tr>
-              <tr>
-                <td><strong>Custody of Capital</strong></td>
-                <td>100% in your own bank, demat & AMC accounts. We never touch your funds.</td>
-                <td>Often bundled with proprietary bank wealth portals and relationship lock-ins.</td>
-              </tr>
-              <tr>
-                <td><strong>Tax & Exit Strategy</strong></td>
-                <td>Annual ₹1.25L LTCG harvesting, tax-loss offsets, and asset-location optimization.</td>
-                <td>Frequent churn triggers short-term capital gains and exit loads.</td>
-              </tr>
-            </tbody>
-          </table>
+
+        <div class="panel">
+          <div class="readiness-box">
+            <div class="readiness-top">
+              <div class="readiness-label">Annual Audit Readiness Tracker</div>
+              <div class="readiness-meta">
+                <span class="portal-note">Managed &amp; automated inside your vintushtech admin portal.</span>
+                <span class="readiness-pct mono" id="readiness-pct">50%</span>
+              </div>
+            </div>
+            <div class="progress-track" role="progressbar" aria-label="Audit readiness percentage" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" id="readiness-progressbar">
+              <div class="progress-fill" id="readiness-fill" style="width: 50%;"></div>
+            </div>
+            <div style="margin-top:0.45rem; font-size:0.76rem; color:var(--text-muted);" id="readiness-summary">4 of 8 items verified (sample workflow data)</div>
+          </div>
+
+          <div class="toolbar">
+            <div class="filter-pills" id="audit-filters" role="group" aria-label="Filter audit checklist"></div>
+          </div>
+
+          <div class="checklist" id="audit-list"></div>
         </div>
       </div>
     </section>
 
-    <!-- Client Archetypes -->
-    <section class="section section-alt">
+    <!-- Pillar 2: Ad Code Checks -->
+    <section class="section section-surface" id="ad-code-checks">
       <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">Who We Advise</div>
-          <h2 class="section-title">Built for households with complex balance sheets.</h2>
+        <div class="section-split section-split-reverse">
+          <figure class="section-visual">
+            <img src="assets/images/ad-code-checks.jpg" width="1376" height="768" loading="lazy" alt="Minimalist visual of ad code compliance scanner inspecting digital creative cards" />
+          </figure>
+          <div class="section-head-copy">
+            <span class="pill">Ad Code Checks</span>
+            <h2 class="section-title">Advertisement Code &amp; BASL / RAASB Pre-Check Archive</h2>
+            <p class="section-desc">Test promotional copy against prohibited claims and missing disclosures before submission, then review timestamped approval records.</p>
+          </div>
         </div>
-        <div class="grid-2">
-          <article class="card">
-            <span class="tag" style="margin-bottom:0.75rem;">Corporate & Tech Executives</span>
-            <h3 style="margin:0 0 0.5rem;">RSU / ESOP Concentration & Tax Structuring</h3>
-            <p style="color:var(--text-secondary); margin:0 0 1rem;">
-              Senior engineers and leaders often hold 40%–70% of net worth in a single employer’s vested stock. We build disciplined quarterly sell-down schedules and diversify into global/domestic core sleeves.
+
+        <div class="ad-grid">
+          <div class="panel">
+            <div class="panel-head">
+              <div>
+                <h3 class="panel-title">Interactive Ad Compliance Checker (Try Live)</h3>
+                <p class="panel-sub">Load a preset or paste your own draft copy for an instant rule check.</p>
+              </div>
+            </div>
+
+            <div class="preset-row">
+              <button type="button" class="btn btn-outline btn-sm" id="preset-compliant">Compliant Webinar Ad</button>
+              <button type="button" class="btn btn-outline btn-sm" id="preset-noncompliant">Non-Compliant "Guaranteed 25% Returns" WhatsApp Forward</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="preset-clear">Clear</button>
+            </div>
+
+            <div class="form-row">
+              <label class="form-label" for="ad-platform">Target Platform</label>
+              <select class="select" id="ad-platform">
+                <option value="Webinar">Webinar</option>
+                <option value="WhatsApp">WhatsApp</option>
+                <option value="LinkedIn">LinkedIn</option>
+                <option value="YouTube">YouTube</option>
+                <option value="Telegram">Telegram</option>
+              </select>
+            </div>
+
+            <label class="form-label" for="ad-copy-input" style="display:block; margin-bottom:0.35rem;">Draft Creative Copy</label>
+            <textarea class="textarea" id="ad-copy-input" placeholder="Paste webinar, LinkedIn, YouTube, Telegram, or WhatsApp copy to check for prohibited words, SEBI Reg. No., and standard warning disclaimer..."></textarea>
+
+            <div class="checker-actions">
+              <span style="font-size:0.74rem; color:var(--text-muted);">Rule-based demo screening only (not a legal or BASL/RAASB approval).</span>
+              <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+                <button type="button" class="btn btn-outline btn-sm" id="log-ad-btn" hidden>Save to Demo Archive</button>
+                <button type="button" class="btn btn-primary btn-sm" id="run-ad-check-btn">Run Instant Rule Check</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="result-card" id="ad-check-result" aria-live="polite">
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:0.5rem; flex-wrap:wrap;">
+              <strong style="font-size:0.9rem;">Rule Check Output</strong>
+              <span class="pill" id="ad-result-badge">Ready to Scan</span>
+            </div>
+            <p style="margin:0; font-size:0.82rem; color:var(--text-secondary);" id="ad-result-summary">
+              Click a sample preset or enter creative text and press "Run Instant Rule Check".
             </p>
-            <a href="methodology.html" class="strip-link">Explore Asset Architecture →</a>
-          </article>
-          <article class="card">
-            <span class="tag" style="margin-bottom:0.75rem;">Business Owners & Physicians</span>
-            <h3 style="margin:0 0 0.5rem;">Ring-Fencing Personal Wealth from Operating Risk</h3>
-            <p style="color:var(--text-secondary); margin:0 0 1rem;">
-              Entrepreneurs and medical practitioners face lumpy cash flows and business liability exposure. We separate working capital from long-term HUF/family retirement vaults.
+            <ul class="rule-list" id="ad-rule-list"></ul>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <h3 class="panel-title">Timestamped BASL / RAASB Archive Table</h3>
+              <p class="panel-sub">Searchable sample log of approved creatives with pre-check references and proof previews.</p>
+            </div>
+            <div class="search-controls">
+              <label class="sr-only" for="ad-search">Search ad archive</label>
+              <input type="search" class="input input-inline" id="ad-search" placeholder="Search ID, platform, ref..." />
+              <label class="sr-only" for="ad-platform-filter">Filter by platform</label>
+              <select class="select select-inline" id="ad-platform-filter">
+                <option value="All">All Platforms</option>
+                <option value="LinkedIn">LinkedIn</option>
+                <option value="YouTube">YouTube</option>
+                <option value="Telegram">Telegram</option>
+                <option value="Webinar">Webinar</option>
+                <option value="WhatsApp">WhatsApp</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Archive ID</th>
+                  <th>Platform</th>
+                  <th>Creative Title</th>
+                  <th>BASL / RAASB Approval Ref</th>
+                  <th>Pre-Check Timestamp</th>
+                  <th>Status</th>
+                  <th>Proof</th>
+                </tr>
+              </thead>
+              <tbody id="ad-archive-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Automated Filing Reminders -->
+    <section class="section" id="filing-reminders">
+      <div class="container">
+        <div class="section-split">
+          <div class="section-head-copy">
+            <span class="pill">Automated Filing Reminders</span>
+            <h2 class="section-title">SEBI Filing &amp; Deadline Reminders Panel</h2>
+            <p class="section-desc">Configure monthly, quarterly, half-yearly (RAASB/IAASB), and annual audit reminders with live Email and WhatsApp preview toggles.</p>
+            <div style="margin-top:0.85rem;">
+              <span class="portal-note">Managed &amp; automated inside your vintushtech admin portal.</span>
+            </div>
+          </div>
+          <figure class="section-visual">
+            <img src="assets/images/filing-reminders.jpg" width="1376" height="768" loading="lazy" alt="Minimalist visual of modular compliance calendar synced with Email and WhatsApp notification tiles" />
+          </figure>
+        </div>
+
+        <div class="reminder-list" id="reminder-list"></div>
+      </div>
+    </section>
+
+    <!-- Pillar 3: Structured Records -->
+    <section class="section section-surface" id="structured-records">
+      <div class="container">
+        <div class="section-split section-split-reverse">
+          <figure class="section-visual">
+            <img src="assets/images/structured-records.jpg" width="1376" height="768" loading="lazy" alt="Minimalist visual of 5-year structured compliance record-keeping vault with security lock" />
+          </figure>
+          <div class="section-head-copy">
+            <span class="pill">Structured Records</span>
+            <h2 class="section-title">5-Year Record-Keeping Vault</h2>
+            <p class="section-desc">Filter indexed compliance records with 5-year retention timestamps and privacy-masked client identifiers.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="toolbar">
+            <div class="filter-pills" id="vault-filters" role="group" aria-label="Filter record categories"></div>
+            <div class="search-controls">
+              <label class="sr-only" for="vault-search">Search compliance vault</label>
+              <input type="search" class="input input-inline" id="vault-search" placeholder="Search record ID, masked client..." />
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Record ID</th>
+                  <th>Category</th>
+                  <th>Client ID (Masked)</th>
+                  <th>Document / Entry</th>
+                  <th>5-Year Retention Window</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="vault-body"></tbody>
+            </table>
+          </div>
+
+          <div class="export-callout">
+            <div>
+              <h3>1-Click Audit Export Pack (Demo)</h3>
+              <p>Bundle checklist logs, BASL/RAASB archive records, KYC/MITC entries, and grievance history into a sample CSV or JSON export.</p>
+            </div>
+            <button type="button" class="btn btn-primary" id="open-export-btn">Generate Audit Export Pack</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partner Clarification & Conversion -->
+    <section class="section" id="partner-and-contact">
+      <div class="container">
+        <div class="partner-card">
+          <figure class="partner-visual">
+            <img src="assets/images/partner-bridge.jpg" width="1376" height="768" loading="lazy" alt="Minimalist visual of compliance software platform bridging handoff to statutory audit team" />
+          </figure>
+          <div class="partner-copy">
+            <span class="pill">Role Boundary &amp; Audit Partner</span>
+            <h2>Software by vintushtech. Statutory Audits by KP RegTech.</h2>
+            <p>
+              <strong>vintushtech</strong> provides the ongoing compliance software while <strong>KP RegTech</strong> supports statutory annual audits and regulatory advisory.
             </p>
-            <a href="advisory.html" class="strip-link">View Wealth Mandates →</a>
-          </article>
-          <article class="card">
-            <span class="tag" style="margin-bottom:0.75rem;">Pre-Retirees (Age 48–62)</span>
-            <h3 style="margin:0 0 0.5rem;">3-Bucket Retirement Income & Inflation Shield</h3>
-            <p style="color:var(--text-secondary); margin:0 0 1rem;">
-              Transitioning from accumulation to paycheck replacement requires protecting against early-year market crashes while outpacing 7%+ healthcare and lifestyle inflation.
-            </p>
-            <a href="insights.html" class="strip-link">Read Sequence-Risk Brief →</a>
-          </article>
-          <article class="card">
-            <span class="tag" style="margin-bottom:0.75rem;">NRI Families (GCC / UK / SG / US)</span>
-            <h3 style="margin:0 0 0.5rem;">FEMA, NRE/NRO & Return-to-India Planning</h3>
-            <p style="color:var(--text-secondary); margin:0 0 1rem;">
-              Cross-border asset allocation aligned with DTAA treaties, RNOR transition windows, and non-PFIC structuring for US-tax-resident NRIs.
-            </p>
-            <a href="enquiry.html" class="strip-link">Start Cross-Border Intake →</a>
-          </article>
+            <div style="margin-top:0.95rem;">
+              <a class="btn btn-outline" href="https://www.kpregtech.com/services/" target="_blank" rel="noopener noreferrer">Visit KP RegTech Services -&gt;</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-band">
+          <div>
+            <h2>Ready to structure your ongoing RA or IA compliance workflow?</h2>
+            <p>See how your checklists, ad pre-check archives, filing reminders, and 5-year records fit inside one clean portal.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-inverse" href="https://vintushtech.com/contact/" target="_blank" rel="noopener noreferrer">Book 30-Min Consultation</a>
+            <a class="btn btn-inverse-outline" href="https://vintushtech.com/services/sebi-audit-compliance-software/" target="_blank" rel="noopener noreferrer">Explore Service Scope</a>
+            <a class="btn btn-inverse-outline" href="https://vintushtech.com/demos/" target="_blank" rel="noopener noreferrer">All Live Demos</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <div id="site-footer"></div>
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand-link" href="https://vintushtech.com/" target="_blank" rel="noopener noreferrer">
+            <img class="brand-logo" src="https://vintushtech.com/static/website/images/favicon-64.png" width="24" height="24" alt="vintushtech logo" />
+            <strong style="font-size:0.95rem; color:var(--text-primary);">vintushtech</strong>
+          </a>
+          <p>
+            Software designed to support annual RA and IA compliance workflows, Advertisement Code and BASL/RAASB checks, automated filing reminders, and structured compliance record-keeping systems (this is software, not a professional audit).
+          </p>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer links">
+          <a href="https://vintushtech.com/" target="_blank" rel="noopener noreferrer">vintushtech Home</a>
+          <a href="https://vintushtech.com/services/sebi-audit-compliance-software/" target="_blank" rel="noopener noreferrer">Explore Service Scope</a>
+          <a href="https://vintushtech.com/demos/" target="_blank" rel="noopener noreferrer">All Live Demos</a>
+          <a href="https://vintushtech.com/contact/" target="_blank" rel="noopener noreferrer">Book 30-Min Consultation</a>
+          <a href="https://www.kpregtech.com/services/" target="_blank" rel="noopener noreferrer">KP RegTech Services</a>
+        </nav>
+      </div>
+
+      <p class="footer-notice">
+        <strong>Demo Website -</strong> This is a visual demonstration created by <strong>vintushtech</strong> (<a href="https://vintushtech.com/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;">https://vintushtech.com/</a>). All records, deadlines, pre-check IDs, and logs shown are illustrative sample data and should not be considered an official audit conclusion or regulatory advice.
+      </p>
+
+      <div class="footer-bottom">
+        <span>Ongoing Audits &amp; Compliance Software Demo by vintushtech.</span>
+        <span>Watermark: <span class="mono">ILLUSTRATIVE DEMO DATA - VINTUSHTECH</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Archived Proof Modal -->
+  <div class="modal-backdrop" id="proof-modal" hidden role="dialog" aria-modal="true" aria-labelledby="proof-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <span class="pill pill-ok">Approved Archive Proof</span>
+          <h3 class="modal-title" id="proof-modal-title">Archived Creative Proof</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="proof-modal" aria-label="Close modal">&times;</button>
+      </div>
+      <div id="proof-modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline btn-sm" id="download-proof-json">Download Proof JSON</button>
+        <button type="button" class="btn btn-primary btn-sm" data-close-modal="proof-modal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Audit Export Pack Modal -->
+  <div class="modal-backdrop" id="export-modal" hidden role="dialog" aria-modal="true" aria-labelledby="export-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <span class="pill">ILLUSTRATIVE DEMO DATA - VINTUSHTECH</span>
+          <h3 class="modal-title" id="export-modal-title">Audit Export Pack Preview</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="export-modal" aria-label="Close modal">&times;</button>
+      </div>
+      <p style="margin:0 0 0.85rem; font-size:0.82rem; color:var(--text-secondary);">
+        This sample export pack bundles current demo state across four audit folders. All exported files include the watermark <span class="mono">ILLUSTRATIVE DEMO DATA - VINTUSHTECH</span>.
+      </p>
+      <div class="bundle-list" id="export-bundle-list"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline btn-sm" id="download-export-json">Download Sample JSON</button>
+        <button type="button" class="btn btn-primary btn-sm" id="download-export-csv">Download Sample CSV</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
   <script type="module" src="scripts/app.js"></script>
 </body>
 </html>

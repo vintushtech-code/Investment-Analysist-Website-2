@@ -3,28 +3,28 @@
 
 [[redirects]]
   from = "/advisory"
-  to = "/advisory.html"
-  status = 200
+  to = "/"
+  status = 301
 
 [[redirects]]
   from = "/methodology"
-  to = "/methodology.html"
-  status = 200
+  to = "/"
+  status = 301
 
 [[redirects]]
   from = "/insights"
-  to = "/insights.html"
-  status = 200
+  to = "/"
+  status = 301
 
 [[redirects]]
   from = "/compliance"
-  to = "/compliance.html"
-  status = 200
+  to = "/"
+  status = 301
 
 [[redirects]]
   from = "/enquiry"
-  to = "/enquiry.html"
-  status = 200
+  to = "/"
+  status = 301
 
 [[headers]]
   for = "/*"
@@ -42,3 +42,8 @@
   for = "/scripts/*"
   [headers.values]
     Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
